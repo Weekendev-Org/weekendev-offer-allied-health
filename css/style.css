@@ -140,22 +140,35 @@ details[open] summary:after {
   padding-bottom: 22px;
 }
 
-.vt:before {
+/* connecting line: :before runs up from the number, :after runs down.
+   11px is half the .vt bottom padding, so numbers centre on the card. */
+.vt:before,
+.vt:after {
   content: "";
   position: absolute;
-  top: 44px;
-  bottom: -4px;
-  border-radius: 2px;
 }
 
-.vt.last:before {
+.vt:before {
+  top: 0;
+  bottom: calc(50% + 11px);
+}
+
+.vt:after {
+  top: calc(50% - 11px);
+  bottom: 0;
+}
+
+.vt:first-child:before,
+.vt.last:after {
   display: none;
 }
 
 .vtn {
   position: absolute;
   left: 0;
-  top: 0;
+  top: calc(50% - 11px);
+  transform: translateY(-50%);
+  z-index: 1;
   width: 46px;
   height: 46px;
   border-radius: 50%;
@@ -859,7 +872,8 @@ header {
   margin: 0;
 }
 
-.vt:before {
+.vt:before,
+.vt:after {
   background: rgba(15, 15, 13, 0.22);
   width: 2px;
   left: 22px;
