@@ -1068,11 +1068,12 @@ header {
   background: var(--cream);
   color: var(--ink);
   border-radius: 28px;
-  max-width: none;
-  margin: 48px 0 0;
+  width: 100%;
+  max-width: 800px;
+  margin: 48px auto 0;
   padding: 44px 40px;
   box-shadow: none;
-  text-align: left;
+  text-align: center;
 }
 
 .o2was {
@@ -1381,7 +1382,7 @@ details p {
 .o2total {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
 }
 
 .o2total .btn {
@@ -1560,19 +1561,13 @@ section:not(.hero) .wrap > .sub {
 }
 
 @media (max-width: 700px) {
-  .o2total {
-    position: relative;
-  }
-
   .o2sticker {
-    position: absolute;
-    right: 10px;
-    top: 72px;
-    left: auto;
-    margin: 0;
+    position: relative;
+    right: auto;
+    top: auto;
+    margin: 14px auto 0;
     width: 92px;
     height: 92px;
-    z-index: 2;
   }
 
   .o2sticker b {
@@ -1590,8 +1585,7 @@ section:not(.hero) .wrap > .sub {
   }
 
   .o2pw {
-    position: static;
-    margin: 26px 0 34px;
+    margin: 6px 0 26px;
   }
 
   .o2pw .o2big {
