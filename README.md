@@ -15,7 +15,11 @@ python3 -m http.server 8000
 - `index.html`: landing page content and inline SVG icons
 - `terms.html`: terms page. The header and footer are copied from `index.html`, so change both together
 - `css/style.css`: styles. Part 1 is the base layout, Part 2 is the weekendev.com theme that overrides it
-- `js/main.js`: floating call button and guarantee chart animation
+- `js/main.js`: floating call button, booking form and guarantee chart animation
 - `assets/images/`: favicon (placeholder) and Google results screenshot
 
 Fonts (Geist, Geist Mono, Instrument Serif) load from the jsDelivr CDN.
+
+## Booking form
+
+The form does not send anywhere yet. Set the `action` of `.bookform` in `index.html` to a form service URL such as Formspree.
