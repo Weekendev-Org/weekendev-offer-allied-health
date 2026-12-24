@@ -91,22 +91,6 @@ details[open] summary:after {
   content: "–";
 }
 
-/* terms */
-
-.terms h3 {
-  margin-bottom: 14px;
-}
-
-.terms ul {
-  padding-left: 18px;
-}
-
-.terms li {
-  margin-bottom: 12px;
-}
-
-/* final */
-
 .foot .logo {
   display: inline-block;
   margin-bottom: 12px;
@@ -1324,19 +1308,31 @@ details p {
   color: var(--mut);
 }
 
-/* terms */
-.terms {
-  max-width: 860px;
-  margin: 0;
+/* terms page (terms.html) */
+.terms-page {
+  padding: 72px 0 112px;
 }
 
-.terms h3 {
-  font-size: 26px;
+.terms {
+  max-width: 808px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.terms h1 {
+  font-size: clamp(40px, 6vw, 68px);
+  margin-bottom: 36px;
 }
 
 .terms ul {
-  font-size: 14.5px;
+  padding-left: 20px;
+  font-size: 17px;
+  line-height: 1.65;
   color: var(--mut);
+}
+
+.terms li {
+  margin-bottom: 18px;
 }
 
 /* final CTA */
@@ -1389,16 +1385,6 @@ details p {
 .o2pw {
   display: block;
   position: relative;
-}
-
-#terms .terms {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-#terms .terms ul {
-  max-width: 860px;
 }
 
 .foot {
