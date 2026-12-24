@@ -1310,34 +1310,51 @@ details p {
   color: var(--mut);
 }
 
-/* terms page (terms.html) */
-.terms-page {
+/* terms.html and privacy.html */
+.legal-page {
   padding: 72px 0 112px;
 }
 
-.terms {
+.legal {
   max-width: 808px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-.terms h1 {
+.legal h1 {
   font-size: clamp(40px, 6vw, 68px);
   margin-bottom: 36px;
 }
 
-.terms ul {
+.legal ul {
   padding-left: 20px;
   font-size: 17px;
   line-height: 1.65;
   color: var(--mut);
 }
 
-.terms li {
+.legal li {
   margin-bottom: 18px;
 }
 
-.terms .abn {
+.legal > h2 {
+  font-size: 26px;
+  margin: 44px 0 14px;
+}
+
+.legal > p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--mut);
+}
+
+.legal p a {
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+
+.legal > .abn {
+  color: var(--ink);
   margin-top: 40px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
