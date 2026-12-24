@@ -91,19 +91,6 @@ details[open] summary:after {
   content: "–";
 }
 
-.foot .logo {
-  display: inline-block;
-  margin-bottom: 12px;
-}
-
-.foot p {
-  font-size: 12px;
-}
-
-.foot p a {
-  margin: 0 8px;
-}
-
 .float {
   display: none;
   position: fixed;
@@ -1359,22 +1346,6 @@ details p {
   font-size: 19px;
 }
 
-/* footer */
-.foot {
-  text-align: left;
-  border-top: 1px solid var(--line);
-  max-width: 1180px;
-  margin: 0 auto;
-}
-
-.foot .logo {
-  font-size: 34px;
-}
-
-.foot p {
-  color: var(--mut);
-}
-
 .float {
   box-shadow: 0 14px 34px rgba(15, 15, 13, 0.22);
 }
@@ -1394,14 +1365,6 @@ details p {
 .o2pw {
   display: block;
   position: relative;
-}
-
-.foot {
-  padding: 56px 24px 72px;
-}
-
-.foot p a:first-child {
-  margin-left: 0;
 }
 
 .gx.anim.in .gxarea {
@@ -1647,25 +1610,6 @@ section:not(.hero) .wrap > .sub {
   display: none;
 }
 
-/* black footer */
-footer.foot {
-  background: var(--dark);
-  max-width: none;
-  margin: 0;
-  border-top: 0;
-  color: #fff;
-}
-
-footer.foot .logo {
-  text-shadow: none;
-  -webkit-text-stroke: 0;
-}
-
-footer.foot p,
-footer.foot p a {
-  color: #fff;
-}
-
 /* real logo: lime block behind "weeken", "dev" plain */
 .logo {
   color: var(--ink);
@@ -1699,29 +1643,29 @@ footer.foot p a {
   font-size: 22px;
 }
 
-footer.foot .logo {
-  font-size: 34px;
-}
-
-footer.foot .logo .lw {
-  color: var(--ink);
-}
-
-footer.foot .logo span {
-  color: #fff;
-}
-
-/* big wordmark footer */
-footer.foot {
+/* footer: centred text above the big wordmark */
+.foot {
   padding: 64px 0 0;
   overflow: hidden;
+  background: var(--dark);
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
 }
 
-footer.foot .fwrap {
-  padding: 0 max(24px, calc((100% - 1180px) / 2)) 56px;
+.foot .fwrap {
+  padding: 0 24px 56px;
 }
 
-footer.foot .bigmark {
+.foot p + p {
+  margin-top: 6px;
+}
+
+.foot p a {
+  margin: 0 8px;
+}
+
+.foot .bigmark {
   display: block;
   width: 100%;
   height: auto;
